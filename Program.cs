@@ -1,0 +1,3 @@
+﻿using ConsoleSolitaire;
+
+Game.Run();
