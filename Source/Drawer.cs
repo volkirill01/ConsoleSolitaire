@@ -246,7 +246,7 @@ namespace ConsoleSolitaire
 			Console.SetCursorPosition(Console.WindowWidth - $"{moves} moves  {stock} stock  {seed} seed".Length, statusBarPosY);
 			Console.Write($"\x1b[0m{moves} \x1b[90mmoves  \x1b[0m{stock} \x1b[90mstock  \x1b[0m{seed} \x1b[90mseed\x1b[0m\n");
 
-			Console.Write($"\x1b[100m\x1b[97m[\x1b[4mR\x1b[24mestart]\u001b[0m      \x1b[90mPickup(LMB) Drop(RMB)\x1b[0m\n");
+			Console.Write($"\x1b[2K\x1b[100m\x1b[97m[\x1b[4mR\x1b[24mestart]\u001b[0m      \x1b[90mPickup(LMB) Drop(RMB)\x1b[0m\n");
 
 			//string mousePosDebugStr = $"{lastMousePos.X} {lastMousePos.Y}";
 			//Console.SetCursorPosition(Console.WindowWidth - mousePosDebugStr.Length, statusBarPosY + 1);
